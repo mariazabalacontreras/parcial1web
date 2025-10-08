@@ -1,0 +1,75 @@
+.contenedor1{
+
+    width: 100%;
+    height: 50px;
+    display: flex;
+    
+    gap: 60px;
+}
+
+.titulo{
+
+    font-size: 31px;
+
+}
+
+.texto1{
+
+    font-size: 17px;
+    color: black;
+    padding-top: 10px;
+    font-weight: bold;
+    text-decoration: none;
+
+}
+
+.divIzquierdo{
+
+    width: 50%;
+    
+    display: flex;
+}
+
+.contenedor2{
+    display: flex;
+}
+
+.divDerecho{
+    
+    width: 50%;
+}
+
+.contenedor3{
+
+    gap: 10px;
+    flex-wrap: wrap;
+
+}
+
+.contenedor4{
+
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.divDerecho1{
+
+    width: 50%;
+    border: 0px black solid;
+
+}
+
+.divIzquierdo1{
+
+    width: 50%;
+    border: 0px black solid;
+    
+}
+
+.contenedor5{
+
+    display: flex;
+    padding-top: 10px;
+    height: 400px;
+}
+
